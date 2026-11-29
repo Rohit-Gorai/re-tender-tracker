@@ -1305,6 +1305,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-d685a27a33dd,NVVN,"winner from press or AI, conf
 LOW,WINNER_NEEDS_VERIFICATION,T-226a0ba9eb2e,NVVN,"winner from press or AI, confirm before use",Sunsure
 LOW,WINNER_NEEDS_VERIFICATION,T-192f9aa24471,NVVN,"winner from press or AI, confirm before use",Rays Power
 LOW,WINNER_NEEDS_VERIFICATION,T-0f013f4343a1,NVVN,"winner from press or AI, confirm before use",Renew
+LOW,WINNER_NEEDS_VERIFICATION,T-eb2b7bb9bc9f,NVVN,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-f504d9c8dc54,SECI,"winner from press or AI, confirm before use",Resolven
 LOW,WINNER_NEEDS_VERIFICATION,T-2316ce5c96dc,SECI,"winner from press or AI, confirm before use",Greenko; Tata Power; Torrent
 LOW,WINNER_NEEDS_VERIFICATION,T-cc515c96331c,SECI,"winner from press or AI, confirm before use",Resolven
@@ -1365,6 +1366,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-66a1117cef33,SECI,"winner from press or AI, conf
 LOW,WINNER_NEEDS_VERIFICATION,T-e6c0d96a4816,SECI,"winner from press or AI, confirm before use",Torrent
 LOW,WINNER_NEEDS_VERIFICATION,T-b35174319e13,SECI,"winner from press or AI, confirm before use",renew
 LOW,WINNER_NEEDS_VERIFICATION,T-8fd18ed1a827,SECI,"winner from press or AI, confirm before use",Renew
+LOW,WINNER_NEEDS_VERIFICATION,T-8b1a333ba5d9,SECI,"winner from press or AI, confirm before use",Juniper Green
 LOW,WINNER_NEEDS_VERIFICATION,T-8a50373c8d89,SJVN,"winner from press or AI, confirm before use",Renew; Resolven
 LOW,WINNER_NEEDS_VERIFICATION,T-58954615e819,SJVN,"winner from press or AI, confirm before use",Sembcorp; renew
 LOW,WINNER_NEEDS_VERIFICATION,T-09598eb67675,SJVN,"winner from press or AI, confirm before use",ACME Solar
@@ -1396,6 +1398,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-719c789a5a75,SJVN Green Energy,"winner from pres
 LOW,WINNER_NEEDS_VERIFICATION,T-b87ad922fb8e,SJVN Green Energy,"winner from press or AI, confirm before use",ReNew; Serentica
 LOW,WINNER_NEEDS_VERIFICATION,T-23cce7c9b7c6,SJVN Green Energy,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-f5ef5ba19b78,SJVN Green Energy,"winner from press or AI, confirm before use",Renew
+LOW,WINNER_NEEDS_VERIFICATION,T-5029cc4f7915,SJVN Green Energy,"winner from press or AI, confirm before use",NLC India
 LOW,WINNER_NEEDS_VERIFICATION,T-354bc7d40a8b,UPPCL,"winner from press or AI, confirm before use",Adani Green
 LOW,WINNER_NEEDS_VERIFICATION,T-b235e4c4bf9f,UPPCL,"winner from press or AI, confirm before use",NTPC Green
 LOW,WINNER_NEEDS_VERIFICATION,T-9e6d81f16a2c,UPPCL,"winner from press or AI, confirm before use",Adani Green
