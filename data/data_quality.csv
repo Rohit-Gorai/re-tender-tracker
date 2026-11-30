@@ -869,7 +869,6 @@ LOW,WINNER_NOT_FOUND,T-13acbda916b7,NTPC,material tender closed with no winner f
 HIGH,POSSIBLE_DUPLICATE,T-7a4a7e61e2d8,SECI,same reference number on two records,SECI/CP/MI/00/0002/26-27
 LOW,WINNER_NOT_FOUND,T-b9e66d438d42,NTPC,material tender closed with no winner found yet,600.0
 LOW,WINNER_NOT_FOUND,T-58c1cdb28df1,NTPC,material tender closed with no winner found yet,2000.0
-LOW,WINNER_NOT_FOUND,T-35f369c8a56e,NTPC,material tender closed with no winner found yet,1200.0
 LOW,WINNER_NOT_FOUND,T-fe136731b73b,NTPC,material tender closed with no winner found yet,379.5
 LOW,WINNER_NOT_FOUND,T-32e6438e5564,NTPC,material tender closed with no winner found yet,1080.0
 HIGH,POSSIBLE_DUPLICATE,T-5e9b7edc2288,SECI,same reference number on two records,SECI/CP/IPP/13/0002/26-27
@@ -919,6 +918,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-ff2d1ff995b7,MSEDCL,"winner from press or AI, co
 LOW,WINNER_NEEDS_VERIFICATION,T-043ca759bec1,MSEDCL,"winner from press or AI, confirm before use",Oswal
 LOW,WINNER_NEEDS_VERIFICATION,T-f8e35fbf4d7a,MSEDCL,"winner from press or AI, confirm before use",Adani Power
 LOW,WINNER_NEEDS_VERIFICATION,T-e4e693b19670,MSEDCL,"winner from press or AI, confirm before use",Renew
+LOW,WINNER_NEEDS_VERIFICATION,T-8ae976e7e244,MSEDCL,"winner from press or AI, confirm before use",Adani Power
 HIGH,POSSIBLE_DUPLICATE,6d051a53ce87,NHPC,same reference number on two records,GEM/2026/B/7932599
 HIGH,POSSIBLE_DUPLICATE,f611f7f62384,NHPC,same reference number on two records,2026NHPC9233841
 HIGH,POSSIBLE_DUPLICATE,193203cc5990,NHPC,same reference number on two records,GEM/2026/B/7908444DATED25-08-2026
