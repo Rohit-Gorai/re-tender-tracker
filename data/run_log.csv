@@ -541,3 +541,9 @@ run_date,source,status,rows,seconds,error
 2026-11-30,NTPC_RE,OK,7,3.6,
 2026-11-30,NTPC_RE_ARCHIVE,OK,376,4.5,
 2026-11-30,NHPC,EMPTY,0,17.5,
+2026-12-02,SECI,OK,16,3.7,
+2026-12-02,SECI_ARCHIVE,OK,275,1.9,
+2026-12-02,SECI_AWARDED,FAILED,0,12.7,fetch failed for https://www.seci.co.in/Bidder/view/tender/results/all-award/list/bidder: 500 Server Error: Internal Server Error for url: https://www.seci.co.in/Bidder/view/tender/results/all-award/list/bidder
+2026-12-02,NTPC_RE,OK,6,3.4,
+2026-12-02,NTPC_RE_ARCHIVE,OK,377,5.5,
+2026-12-02,NHPC,EMPTY,0,16.3,
