@@ -1,16 +1,16 @@
-# Coverage report - 06 Dec 2026
+# Coverage report - 07 Dec 2026
 
 ## Totals
 
 | Metric | Value |
 |---|---|
-| Canonical tenders | 2121 |
-| Renewable tenders | 1922 |
+| Canonical tenders | 2124 |
+| Renewable tenders | 1925 |
 | Award records | 318 |
 | Unique winners | 41 |
-| Renewable capacity tracked (MW) | 873,551 |
+| Renewable capacity tracked (MW) | 873,847 |
 | Tenders with a winner | 246 |
-| Tenders awaiting a winner | 1676 |
+| Tenders awaiting a winner | 1679 |
 | Records with a tariff | 0 |
 | Financing targets | 186 |
 | Needing manual review | 1382 |
@@ -19,8 +19,8 @@
 
 | Technology | Tenders |
 |---|---|
-| Solar | 609 |
-| Unclassified | 442 |
+| Solar | 611 |
+| Unclassified | 443 |
 | Wind | 169 |
 | Hydro | 158 |
 | Rooftop Solar | 105 |
@@ -36,9 +36,9 @@
 
 | Issuing authority | Tenders |
 |---|---|
-| NTPC | 733 |
+| NTPC | 734 |
 | NHPC | 631 |
-| SECI | 433 |
+| SECI | 435 |
 | SJVN | 28 |
 | GUVNL | 22 |
 | NLC India | 19 |
@@ -53,8 +53,8 @@
 
 | State | Tenders |
 |---|---|
-| (blank) | 1314 |
-| Rajasthan | 130 |
+| (blank) | 1316 |
+| Rajasthan | 131 |
 | Andhra Pradesh | 60 |
 | Gujarat | 59 |
 | Karnataka | 51 |
@@ -70,8 +70,8 @@
 
 | Quality grade | Tenders |
 |---|---|
-| C | 799 |
-| D | 741 |
+| C | 800 |
+| D | 743 |
 | E | 371 |
 | A | 11 |
 
@@ -79,19 +79,19 @@
 
 | Freshness | Tenders |
 |---|---|
-| Fresh | 1909 |
+| Fresh | 1912 |
 | Recently Verified | 13 |
 
 ## Source status this run
 
 | Source | Status | Rows | Seconds |
 |---|---|---|---|
-| SECI | OK | 16 | 3.6 |
-| SECI_ARCHIVE | OK | 275 | 1.9 |
+| SECI | OK | 18 | 4.0 |
+| SECI_ARCHIVE | OK | 275 | 2.1 |
 | SECI_AWARDED | FAILED | 0 | 12.7 |
-| NTPC_RE | OK | 2 | 3.2 |
-| NTPC_RE_ARCHIVE | OK | 381 | 4.0 |
-| NHPC | EMPTY | 0 | 16.8 |
+| NTPC_RE | OK | 3 | 3.1 |
+| NTPC_RE_ARCHIVE | OK | 381 | 7.8 |
+| NHPC | EMPTY | 0 | 18.9 |
 
 ## Coverage limits
 

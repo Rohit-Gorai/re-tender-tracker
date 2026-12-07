@@ -1,8 +1,8 @@
-# Renewable tender tracker - 06 Dec 2026
+# Renewable tender tracker - 07 Dec 2026
 
-- **0** new tenders
-- **0** revised bid dates
-- **9** closing within 7 days
+- **3** new tenders
+- **1** revised bid dates
+- **10** closing within 7 days
 - **318** award records across 246 tenders
 - **186** financing targets
 
@@ -10,6 +10,13 @@
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
+
+## New tenders
+| Authority | Tender | Closes |
+|---|---|---|
+| SECI | Design, Establishment and Operation of a Centralized Renewable Energy Asset Mana | 2027-01-18 |
+| SECI | RfS for assured Peak Supply of 24000 MWh from ISTS-Connected Solar Projects | 2027-01-07 |
+| NTPC | Supply, Installation, Commissioning & Comprehensive O&M and AMC of Robotic Dry M | 2026-12-21 |
 
 ## Financing targets (top 10 by capacity)
 | # | Winner | MW | Tech | COD | Confidence |
