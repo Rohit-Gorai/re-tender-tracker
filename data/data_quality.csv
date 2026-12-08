@@ -878,6 +878,7 @@ LOW,WINNER_NOT_FOUND,T-35f369c8a56e,NTPC,material tender closed with no winner f
 LOW,WINNER_NOT_FOUND,T-e446e8fb9e09,SECI,material tender closed with no winner found yet,1200.0
 LOW,WINNER_NOT_FOUND,T-9de9aad0e53d,NTPC,material tender closed with no winner found yet,600.0
 HIGH,POSSIBLE_DUPLICATE,T-5e9b7edc2288,SECI,same reference number on two records,SECI/CP/IPP/13/0002/26-27
+LOW,WINNER_NOT_FOUND,T-5e9b7edc2288,SECI,material tender closed with no winner found yet,500.0
 HIGH,POSSIBLE_DUPLICATE,T-bd1bd676960c,SECI,same reference number on two records,SECI/CP/IPP/15/0009/26-27
 LOW,WINNER_NEEDS_VERIFICATION,T-70cc4438cd19,GUVNL,"winner from press or AI, confirm before use",NLC India
 LOW,WINNER_NEEDS_VERIFICATION,T-bd812b7761b5,GUVNL,"winner from press or AI, confirm before use",NLC India
@@ -1405,6 +1406,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-4e5a2b1cdcc8,SJVN,"winner from press or AI, conf
 LOW,WINNER_NEEDS_VERIFICATION,T-6bec14492d3a,SJVN,"winner from press or AI, confirm before use",NLC India
 LOW,WINNER_NEEDS_VERIFICATION,T-a4e14b1f1114,SJVN,"winner from press or AI, confirm before use",Tata Power
 LOW,WINNER_NEEDS_VERIFICATION,T-0ab9f1fee397,SJVN,"winner from press or AI, confirm before use",Tata Power
+LOW,WINNER_NEEDS_VERIFICATION,T-7d609baeb063,SJVN,"winner from press or AI, confirm before use",Avaada; Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-d287d11834a0,SJVN Green Energy,"winner from press or AI, confirm before use",ACME Solar; renew
 LOW,WINNER_NEEDS_VERIFICATION,T-719c789a5a75,SJVN Green Energy,"winner from press or AI, confirm before use",NLC India; Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-b87ad922fb8e,SJVN Green Energy,"winner from press or AI, confirm before use",ReNew; Serentica

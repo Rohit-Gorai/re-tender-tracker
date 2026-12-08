@@ -1,12 +1,12 @@
-# Renewable tender tracker - 07 Dec 2026
+# Renewable tender tracker - 08 Dec 2026
 
-- **3** new tenders
-- **1** revised bid dates
+- **2** new tenders
+- **2** revised bid dates
 - **10** closing within 7 days
-- **318** award records across 246 tenders
+- **320** award records across 247 tenders
 - **186** financing targets
 
-**Business scope: FY26 onward. Cutoff 1 April 2025.** 867 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
+**Business scope: FY26 onward. Cutoff 1 April 2025.** 869 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
@@ -14,9 +14,8 @@ Primary output: **data/renewable_tender_winners.csv** (one row per tender-award 
 ## New tenders
 | Authority | Tender | Closes |
 |---|---|---|
-| SECI | Design, Establishment and Operation of a Centralized Renewable Energy Asset Mana | 2027-01-18 |
-| SECI | RfS for assured Peak Supply of 24000 MWh from ISTS-Connected Solar Projects | 2027-01-07 |
-| NTPC | Supply, Installation, Commissioning & Comprehensive O&M and AMC of Robotic Dry M | 2026-12-21 |
+| SECI | Notice Inviting Tender (NIT) Document for Renewal of 2 Nos of AutoCAD® and Procu | 2027-01-07 |
+| SECI | Notice Inviting Tender (NIT) Document for The supply & installation of 55 Deskto | 2027-01-07 |
 
 ## Financing targets (top 10 by capacity)
 | # | Winner | MW | Tech | COD | Confidence |
