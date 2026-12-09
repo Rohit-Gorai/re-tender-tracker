@@ -1,12 +1,12 @@
-# Renewable tender tracker - 08 Dec 2026
+# Renewable tender tracker - 10 Dec 2026
 
 - **2** new tenders
-- **2** revised bid dates
-- **10** closing within 7 days
-- **320** award records across 247 tenders
-- **186** financing targets
+- **0** revised bid dates
+- **6** closing within 7 days
+- **321** award records across 248 tenders
+- **187** financing targets
 
-**Business scope: FY26 onward. Cutoff 1 April 2025.** 869 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
+**Business scope: FY26 onward. Cutoff 1 April 2025.** 874 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
@@ -14,8 +14,8 @@ Primary output: **data/renewable_tender_winners.csv** (one row per tender-award 
 ## New tenders
 | Authority | Tender | Closes |
 |---|---|---|
-| SECI | Notice Inviting Tender (NIT) Document for Renewal of 2 Nos of AutoCAD® and Procu | 2027-01-07 |
-| SECI | Notice Inviting Tender (NIT) Document for The supply & installation of 55 Deskto | 2027-01-07 |
+| NTPC | Hiring of 24 Hours Duty (Driver& VEHICLE) FOR NREL Khavda RE Park Site for a per | 2026-12-19 |
+| NTPC | EOI for Enlistment of Consultants for Undertaking Merger Acquisition, Market Sur | 2027-01-04 |
 
 ## Financing targets (top 10 by capacity)
 | # | Winner | MW | Tech | COD | Confidence |
