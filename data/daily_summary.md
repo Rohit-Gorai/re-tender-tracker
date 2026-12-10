@@ -1,21 +1,15 @@
-# Renewable tender tracker - 10 Dec 2026
+# Renewable tender tracker - 11 Dec 2026
 
-- **2** new tenders
+- **0** new tenders
 - **0** revised bid dates
-- **6** closing within 7 days
-- **321** award records across 248 tenders
-- **187** financing targets
+- **8** closing within 7 days
+- **323** award records across 250 tenders
+- **189** financing targets
 
-**Business scope: FY26 onward. Cutoff 1 April 2025.** 874 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
+**Business scope: FY26 onward. Cutoff 1 April 2025.** 876 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
-
-## New tenders
-| Authority | Tender | Closes |
-|---|---|---|
-| NTPC | Hiring of 24 Hours Duty (Driver& VEHICLE) FOR NREL Khavda RE Park Site for a per | 2026-12-19 |
-| NTPC | EOI for Enlistment of Consultants for Undertaking Merger Acquisition, Market Sur | 2027-01-04 |
 
 ## Financing targets (top 10 by capacity)
 | # | Winner | MW | Tech | COD | Confidence |
