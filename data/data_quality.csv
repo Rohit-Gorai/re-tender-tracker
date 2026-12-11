@@ -880,6 +880,7 @@ LOW,WINNER_NOT_FOUND,T-9de9aad0e53d,NTPC,material tender closed with no winner f
 HIGH,POSSIBLE_DUPLICATE,T-5e9b7edc2288,SECI,same reference number on two records,SECI/CP/IPP/13/0002/26-27
 LOW,WINNER_NOT_FOUND,T-5e9b7edc2288,SECI,material tender closed with no winner found yet,500.0
 LOW,WINNER_NOT_FOUND,T-4d6665b68da1,SECI,material tender closed with no winner found yet,1200.0
+LOW,WINNER_NOT_FOUND,T-9542faf21707,SECI,material tender closed with no winner found yet,800.0
 HIGH,POSSIBLE_DUPLICATE,T-bd1bd676960c,SECI,same reference number on two records,SECI/CP/IPP/15/0009/26-27
 LOW,WINNER_NEEDS_VERIFICATION,T-70cc4438cd19,GUVNL,"winner from press or AI, confirm before use",NLC India
 LOW,WINNER_NEEDS_VERIFICATION,T-bd812b7761b5,GUVNL,"winner from press or AI, confirm before use",NLC India
@@ -1280,6 +1281,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-38a4ea5a9184,NLC India,"winner from press or AI,
 LOW,WINNER_NEEDS_VERIFICATION,T-7f10ebed9ec6,NLC India,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-77a9bef0eb1c,NLC India,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-95fcd6d2d52c,NLC India,"winner from press or AI, confirm before use",Renew
+LOW,WINNER_NEEDS_VERIFICATION,T-b25a7de70269,NLC India,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-08873d53680b,NTPC,"winner from press or AI, confirm before use",NTPC Green
 LOW,WINNER_NEEDS_VERIFICATION,T-513c147e4745,NTPC,"winner from press or AI, confirm before use",SECI
 LOW,WINNER_NEEDS_VERIFICATION,T-98082a4e0e6b,NTPC,"winner from press or AI, confirm before use",NTPC Green
