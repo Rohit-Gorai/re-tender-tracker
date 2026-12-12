@@ -1,7 +1,7 @@
-# Renewable tender tracker - 12 Dec 2026
+# Renewable tender tracker - 13 Dec 2026
 
 - **0** new tenders
-- **1** revised bid dates
+- **0** revised bid dates
 - **7** closing within 7 days
 - **324** award records across 251 tenders
 - **189** financing targets
