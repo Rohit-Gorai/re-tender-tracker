@@ -607,3 +607,9 @@ run_date,source,status,rows,seconds,error
 2026-12-13,NTPC_RE,OK,3,3.2,
 2026-12-13,NTPC_RE_ARCHIVE,OK,383,5.0,
 2026-12-13,NHPC,EMPTY,0,18.4,
+2026-12-14,SECI,FAILED,0,169.0,"fetch failed for https://www.seci.co.in/tenders: HTTPSConnectionPool(host='www.seci.co.in', port=443): Read timed out. (read timeout=45)"
+2026-12-14,SECI_ARCHIVE,FAILED,0,148.5,"fetch failed for https://www.seci.co.in/tenders/archive: HTTPSConnectionPool(host='www.seci.co.in', port=443): Read timed out. (read timeout=45)"
+2026-12-14,SECI_AWARDED,FAILED,0,148.5,"fetch failed for https://www.seci.co.in/Bidder/view/tender/results/all-award/list/bidder: HTTPSConnectionPool(host='www.seci.co.in', port=443): Read timed out. (read timeout=45)"
+2026-12-14,NTPC_RE,OK,3,3.4,
+2026-12-14,NTPC_RE_ARCHIVE,OK,383,4.5,
+2026-12-14,NHPC,EMPTY,0,17.6,
