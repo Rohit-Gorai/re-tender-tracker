@@ -1,12 +1,12 @@
 # Renewable tender tracker - 16 Dec 2026
 
 - **1** new tenders
-- **0** revised bid dates
+- **1** revised bid dates
 - **5** closing within 7 days
 - **326** award records across 253 tenders
 - **191** financing targets
 
-**Business scope: FY26 onward. Cutoff 1 April 2025.** 884 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
+**Business scope: FY26 onward. Cutoff 1 April 2025.** 883 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
@@ -14,7 +14,7 @@ Primary output: **data/renewable_tender_winners.csv** (one row per tender-award 
 ## New tenders
 | Authority | Tender | Closes |
 |---|---|---|
-| SECI | RfS for Setting up of 1200 MW ISTS-Connected Solar PV Power Projects with 1200 M | 2027-01-15 |
+| SECI | Notice Inviting Tender (NIT) Document for Renewal of 2 Nos of AutoCAD® and Procu | 2026-12-28 |
 
 ## Financing targets (top 10 by capacity)
 | # | Winner | MW | Tech | COD | Confidence |

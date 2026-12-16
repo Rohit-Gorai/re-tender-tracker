@@ -4,7 +4,7 @@
 
 | Metric | Value |
 |---|---|
-| Canonical tenders | 2138 |
+| Canonical tenders | 2139 |
 | Renewable tenders | 1937 |
 | Award records | 326 |
 | Unique winners | 41 |
@@ -86,12 +86,12 @@
 
 | Source | Status | Rows | Seconds |
 |---|---|---|---|
-| SECI | OK | 22 | 4.0 |
-| SECI_ARCHIVE | OK | 275 | 2.1 |
-| SECI_AWARDED | FAILED | 0 | 12.8 |
-| NTPC_RE | OK | 4 | 3.3 |
-| NTPC_RE_ARCHIVE | OK | 383 | 5.3 |
-| NHPC | EMPTY | 0 | 16.9 |
+| SECI | OK | 22 | 3.9 |
+| SECI_ARCHIVE | OK | 275 | 2.0 |
+| SECI_AWARDED | FAILED | 0 | 12.7 |
+| NTPC_RE | OK | 4 | 3.5 |
+| NTPC_RE_ARCHIVE | OK | 383 | 4.4 |
+| NHPC | EMPTY | 0 | 17.8 |
 
 ## Coverage limits
 
