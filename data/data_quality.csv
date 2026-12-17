@@ -874,7 +874,6 @@ LOW,WINNER_NOT_FOUND,T-32e6438e5564,NTPC,material tender closed with no winner f
 HIGH,POSSIBLE_DUPLICATE,T-e671476b4d53,SECI,same reference number on two records,SECI/CP/OP/11/0003/26-27
 LOW,WINNER_NOT_FOUND,T-2a1ff5d0c585,NTPC,material tender closed with no winner found yet,600.0
 LOW,WINNER_NOT_FOUND,T-779a723f7e24,NTPC,material tender closed with no winner found yet,600.0
-LOW,WINNER_NOT_FOUND,T-35f369c8a56e,NTPC,material tender closed with no winner found yet,1200.0
 LOW,WINNER_NOT_FOUND,T-e446e8fb9e09,SECI,material tender closed with no winner found yet,1200.0
 LOW,WINNER_NOT_FOUND,T-9de9aad0e53d,NTPC,material tender closed with no winner found yet,600.0
 HIGH,POSSIBLE_DUPLICATE,T-5e9b7edc2288,SECI,same reference number on two records,SECI/CP/IPP/13/0002/26-27
@@ -1421,6 +1420,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-b87ad922fb8e,SJVN Green Energy,"winner from pres
 LOW,WINNER_NEEDS_VERIFICATION,T-23cce7c9b7c6,SJVN Green Energy,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-f5ef5ba19b78,SJVN Green Energy,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-5029cc4f7915,SJVN Green Energy,"winner from press or AI, confirm before use",NLC India
+LOW,WINNER_NEEDS_VERIFICATION,T-ab7c94784bab,SJVN Green Energy,"winner from press or AI, confirm before use",SECI
 LOW,WINNER_NEEDS_VERIFICATION,T-354bc7d40a8b,UPPCL,"winner from press or AI, confirm before use",Adani Green
 LOW,WINNER_NEEDS_VERIFICATION,T-b235e4c4bf9f,UPPCL,"winner from press or AI, confirm before use",NTPC Green
 LOW,WINNER_NEEDS_VERIFICATION,T-9e6d81f16a2c,UPPCL,"winner from press or AI, confirm before use",Adani Green
