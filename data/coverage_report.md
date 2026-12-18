@@ -1,30 +1,30 @@
-# Coverage report - 17 Dec 2026
+# Coverage report - 18 Dec 2026
 
 ## Totals
 
 | Metric | Value |
 |---|---|
-| Canonical tenders | 2140 |
-| Renewable tenders | 1938 |
-| Award records | 327 |
+| Canonical tenders | 2142 |
+| Renewable tenders | 1940 |
+| Award records | 329 |
 | Unique winners | 41 |
-| Renewable capacity tracked (MW) | 881,927 |
-| Tenders with a winner | 254 |
+| Renewable capacity tracked (MW) | 883,132 |
+| Tenders with a winner | 256 |
 | Tenders awaiting a winner | 1684 |
 | Records with a tariff | 0 |
-| Financing targets | 192 |
-| Needing manual review | 1409 |
+| Financing targets | 193 |
+| Needing manual review | 1415 |
 
 ## By technology
 
 | Technology | Tenders |
 |---|---|
-| Solar | 613 |
+| Solar | 614 |
 | Unclassified | 446 |
 | Wind | 170 |
 | Hydro | 159 |
 | Solar + Storage | 107 |
-| Rooftop Solar | 105 |
+| Rooftop Solar | 106 |
 | Energy Storage (BESS) | 77 |
 | Round-the-Clock / CfD / Trading | 58 |
 | Transmission / Evacuation | 56 |
@@ -37,8 +37,8 @@
 | Issuing authority | Tenders |
 |---|---|
 | NTPC | 737 |
-| NHPC | 631 |
-| SECI | 437 |
+| NHPC | 632 |
+| SECI | 438 |
 | SJVN | 30 |
 | GUVNL | 22 |
 | NLC India | 22 |
@@ -53,7 +53,7 @@
 
 | State | Tenders |
 |---|---|
-| (blank) | 1324 |
+| (blank) | 1326 |
 | Rajasthan | 134 |
 | Andhra Pradesh | 60 |
 | Gujarat | 59 |
@@ -71,7 +71,7 @@
 | Quality grade | Tenders |
 |---|---|
 | C | 803 |
-| D | 751 |
+| D | 753 |
 | E | 373 |
 | A | 11 |
 
@@ -79,19 +79,19 @@
 
 | Freshness | Tenders |
 |---|---|
-| Fresh | 1925 |
+| Fresh | 1927 |
 | Recently Verified | 13 |
 
 ## Source status this run
 
 | Source | Status | Rows | Seconds |
 |---|---|---|---|
-| SECI | OK | 21 | 4.0 |
-| SECI_ARCHIVE | OK | 276 | 2.3 |
-| SECI_AWARDED | FAILED | 0 | 12.7 |
-| NTPC_RE | OK | 5 | 3.4 |
-| NTPC_RE_ARCHIVE | OK | 382 | 7.5 |
-| NHPC | EMPTY | 0 | 18.7 |
+| SECI | OK | 21 | 4.2 |
+| SECI_ARCHIVE | OK | 276 | 2.8 |
+| SECI_AWARDED | FAILED | 0 | 12.8 |
+| NTPC_RE | OK | 6 | 3.1 |
+| NTPC_RE_ARCHIVE | OK | 381 | 4.3 |
+| NHPC | EMPTY | 0 | 17.7 |
 
 ## Coverage limits
 
