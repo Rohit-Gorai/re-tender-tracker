@@ -1315,6 +1315,7 @@ MEDIUM,CAPACITY_IMPLAUSIBLE,T-8fbc9c9b1ddc,NTPC Green Energy,"capacity above 5 G
 LOW,WINNER_NEEDS_VERIFICATION,T-8fbc9c9b1ddc,NTPC Green Energy,"winner from press or AI, confirm before use",NTPC Green
 LOW,WINNER_NEEDS_VERIFICATION,T-56a617731be4,NTPC Green Energy,"winner from press or AI, confirm before use",NTPC Green
 LOW,WINNER_NEEDS_VERIFICATION,T-488f7461b864,NTPC Green Energy,"winner from press or AI, confirm before use",Pace Digitek; NTPC Green
+LOW,WINNER_NEEDS_VERIFICATION,T-3695b58672fd,NTPC Green Energy,"winner from press or AI, confirm before use",Pace Digitek; NTPC Green
 LOW,WINNER_NEEDS_VERIFICATION,T-b5f86f00d1d1,NVVN,"winner from press or AI, confirm before use",Sunsure
 LOW,WINNER_NEEDS_VERIFICATION,T-de9dfcb73ed6,NVVN,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-ed8a197bf7c0,NVVN,"winner from press or AI, confirm before use",Sunsure
@@ -1423,6 +1424,8 @@ LOW,WINNER_NEEDS_VERIFICATION,T-23cce7c9b7c6,SJVN Green Energy,"winner from pres
 LOW,WINNER_NEEDS_VERIFICATION,T-f5ef5ba19b78,SJVN Green Energy,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-5029cc4f7915,SJVN Green Energy,"winner from press or AI, confirm before use",NLC India
 LOW,WINNER_NEEDS_VERIFICATION,T-ab7c94784bab,SJVN Green Energy,"winner from press or AI, confirm before use",SECI
+LOW,WINNER_NEEDS_VERIFICATION,T-d131839a40dd,THDC India,"winner from press or AI, confirm before use",THDC
+LOW,WINNER_NEEDS_VERIFICATION,T-501ceb36cf0a,THDC India,"winner from press or AI, confirm before use",THDC
 LOW,WINNER_NEEDS_VERIFICATION,T-354bc7d40a8b,UPPCL,"winner from press or AI, confirm before use",Adani Green
 LOW,WINNER_NEEDS_VERIFICATION,T-b235e4c4bf9f,UPPCL,"winner from press or AI, confirm before use",NTPC Green
 LOW,WINNER_NEEDS_VERIFICATION,T-9e6d81f16a2c,UPPCL,"winner from press or AI, confirm before use",Adani Green
