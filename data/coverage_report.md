@@ -1,4 +1,4 @@
-# Coverage report - 20 Dec 2026
+# Coverage report - 21 Dec 2026
 
 ## Totals
 
@@ -86,12 +86,12 @@
 
 | Source | Status | Rows | Seconds |
 |---|---|---|---|
-| SECI | FAILED | 0 | 169.4 |
-| SECI_ARCHIVE | FAILED | 0 | 148.7 |
-| SECI_AWARDED | FAILED | 0 | 148.7 |
-| NTPC_RE | OK | 4 | 3.5 |
-| NTPC_RE_ARCHIVE | OK | 383 | 4.5 |
-| NHPC | EMPTY | 0 | 17.3 |
+| SECI | OK | 20 | 3.8 |
+| SECI_ARCHIVE | OK | 277 | 2.2 |
+| SECI_AWARDED | FAILED | 0 | 12.7 |
+| NTPC_RE | OK | 4 | 3.3 |
+| NTPC_RE_ARCHIVE | OK | 383 | 6.4 |
+| NHPC | EMPTY | 0 | 16.8 |
 
 ## Coverage limits
 
