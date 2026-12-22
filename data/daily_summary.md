@@ -1,12 +1,12 @@
-# Renewable tender tracker - 21 Dec 2026
+# Renewable tender tracker - 22 Dec 2026
 
 - **0** new tenders
 - **0** revised bid dates
-- **6** closing within 7 days
+- **4** closing within 7 days
 - **333** award records across 259 tenders
 - **193** financing targets
 
-**Business scope: FY26 onward. Cutoff 1 April 2025.** 891 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
+**Business scope: FY26 onward. Cutoff 1 April 2025.** 893 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
