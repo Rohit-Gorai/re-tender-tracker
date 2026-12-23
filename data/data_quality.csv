@@ -880,7 +880,6 @@ HIGH,POSSIBLE_DUPLICATE,T-5e9b7edc2288,SECI,same reference number on two records
 LOW,WINNER_NOT_FOUND,T-5e9b7edc2288,SECI,material tender closed with no winner found yet,500.0
 LOW,WINNER_NOT_FOUND,T-4d6665b68da1,SECI,material tender closed with no winner found yet,1200.0
 LOW,WINNER_NOT_FOUND,T-9542faf21707,SECI,material tender closed with no winner found yet,800.0
-LOW,WINNER_NOT_FOUND,T-3c562021bca0,NTPC,material tender closed with no winner found yet,296.0
 LOW,WINNER_NOT_FOUND,T-35f369c8a56e,NTPC,material tender closed with no winner found yet,1200.0
 HIGH,POSSIBLE_DUPLICATE,T-bd1bd676960c,SECI,same reference number on two records,SECI/CP/IPP/15/0009/26-27
 LOW,WINNER_NEEDS_VERIFICATION,T-70cc4438cd19,GUVNL,"winner from press or AI, confirm before use",NLC India
@@ -923,6 +922,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-d89fb52a28be,MPPMCL,"winner from press or AI, co
 LOW,WINNER_NEEDS_VERIFICATION,T-66278d9af5cd,MPPMCL,"winner from press or AI, confirm before use",Adani Power
 LOW,WINNER_NEEDS_VERIFICATION,T-5a7c91237156,MPPMCL,"winner from press or AI, confirm before use",Ayana Renewable
 LOW,WINNER_NEEDS_VERIFICATION,T-54f6c6f1750a,MPPMCL,"winner from press or AI, confirm before use",Adani Power
+LOW,WINNER_NEEDS_VERIFICATION,T-42e6f3be695e,MPPMCL,"winner from press or AI, confirm before use",Adani Power
 LOW,WINNER_NEEDS_VERIFICATION,T-172f6093be8e,MSEDCL,"winner from press or AI, confirm before use",Adani Power; Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-6697f371e816,MSEDCL,"winner from press or AI, confirm before use",Adani Power
 LOW,WINNER_NEEDS_VERIFICATION,T-b5827573c02f,MSEDCL,"winner from press or AI, confirm before use",Adani Power
