@@ -870,7 +870,6 @@ HIGH,POSSIBLE_DUPLICATE,T-7a4a7e61e2d8,SECI,same reference number on two records
 LOW,WINNER_NOT_FOUND,T-b9e66d438d42,NTPC,material tender closed with no winner found yet,600.0
 LOW,WINNER_NOT_FOUND,T-58c1cdb28df1,NTPC,material tender closed with no winner found yet,2000.0
 LOW,WINNER_NOT_FOUND,T-fe136731b73b,NTPC,material tender closed with no winner found yet,379.5
-LOW,WINNER_NOT_FOUND,T-32e6438e5564,NTPC,material tender closed with no winner found yet,1080.0
 HIGH,POSSIBLE_DUPLICATE,T-e671476b4d53,SECI,same reference number on two records,SECI/CP/OP/11/0003/26-27
 LOW,WINNER_NOT_FOUND,T-2a1ff5d0c585,NTPC,material tender closed with no winner found yet,600.0
 LOW,WINNER_NOT_FOUND,T-779a723f7e24,NTPC,material tender closed with no winner found yet,600.0
