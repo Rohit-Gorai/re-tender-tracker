@@ -1,15 +1,20 @@
-# Renewable tender tracker - 24 Dec 2026
+# Renewable tender tracker - 25 Dec 2026
 
-- **0** new tenders
-- **1** revised bid dates
+- **1** new tenders
+- **0** revised bid dates
 - **9** closing within 7 days
-- **334** award records across 260 tenders
-- **194** financing targets
+- **335** award records across 261 tenders
+- **195** financing targets
 
-**Business scope: FY26 onward. Cutoff 1 April 2025.** 892 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
+**Business scope: FY26 onward. Cutoff 1 April 2025.** 893 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
+
+## New tenders
+| Authority | Tender | Closes |
+|---|---|---|
+| SECI | Notice Inviting Tender (NIT) Document for Renewal of 2 Nos of AutoCAD® and Procu | 2027-01-04 |
 
 ## Financing targets (top 10 by capacity)
 | # | Winner | MW | Tech | COD | Confidence |
