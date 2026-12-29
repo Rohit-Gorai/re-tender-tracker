@@ -1,4 +1,4 @@
-# Coverage report - 28 Dec 2026
+# Coverage report - 29 Dec 2026
 
 ## Totals
 
@@ -13,7 +13,7 @@
 | Tenders awaiting a winner | 1684 |
 | Records with a tariff | 0 |
 | Financing targets | 195 |
-| Needing manual review | 1429 |
+| Needing manual review | 1430 |
 
 ## By technology
 
@@ -86,12 +86,12 @@
 
 | Source | Status | Rows | Seconds |
 |---|---|---|---|
-| SECI | OK | 15 | 3.8 |
-| SECI_ARCHIVE | OK | 282 | 2.1 |
+| SECI | OK | 15 | 4.4 |
+| SECI_ARCHIVE | OK | 282 | 2.0 |
 | SECI_AWARDED | FAILED | 0 | 12.8 |
-| NTPC_RE | OK | 6 | 3.4 |
-| NTPC_RE_ARCHIVE | OK | 381 | 4.3 |
-| NHPC | EMPTY | 0 | 18.0 |
+| NTPC_RE | OK | 4 | 3.1 |
+| NTPC_RE_ARCHIVE | OK | 383 | 4.0 |
+| NHPC | EMPTY | 0 | 18.4 |
 
 ## Coverage limits
 
