@@ -1,32 +1,32 @@
-# Coverage report - 29 Dec 2026
+# Coverage report - 30 Dec 2026
 
 ## Totals
 
 | Metric | Value |
 |---|---|
-| Canonical tenders | 2148 |
-| Renewable tenders | 1945 |
-| Award records | 335 |
+| Canonical tenders | 2150 |
+| Renewable tenders | 1947 |
+| Award records | 336 |
 | Unique winners | 42 |
 | Renewable capacity tracked (MW) | 886,732 |
-| Tenders with a winner | 261 |
-| Tenders awaiting a winner | 1684 |
+| Tenders with a winner | 262 |
+| Tenders awaiting a winner | 1685 |
 | Records with a tariff | 0 |
 | Financing targets | 195 |
-| Needing manual review | 1430 |
+| Needing manual review | 1433 |
 
 ## By technology
 
 | Technology | Tenders |
 |---|---|
 | Solar | 614 |
-| Unclassified | 449 |
+| Unclassified | 450 |
 | Wind | 170 |
 | Hydro | 159 |
 | Solar + Storage | 107 |
 | Rooftop Solar | 106 |
 | Energy Storage (BESS) | 78 |
-| Round-the-Clock / CfD / Trading | 58 |
+| Round-the-Clock / CfD / Trading | 59 |
 | Transmission / Evacuation | 56 |
 | Green Hydrogen / Derivatives | 45 |
 | Wind-Solar Hybrid | 37 |
@@ -38,8 +38,8 @@
 |---|---|
 | NTPC | 737 |
 | NHPC | 632 |
-| SECI | 438 |
-| SJVN | 31 |
+| SECI | 439 |
+| SJVN | 32 |
 | GUVNL | 22 |
 | NLC India | 22 |
 | MPPMCL | 12 |
@@ -53,13 +53,13 @@
 
 | State | Tenders |
 |---|---|
-| (blank) | 1331 |
+| (blank) | 1332 |
 | Rajasthan | 134 |
 | Andhra Pradesh | 60 |
 | Gujarat | 59 |
 | Karnataka | 51 |
 | Jammu and Kashmir | 38 |
-| Maharashtra | 36 |
+| Maharashtra | 37 |
 | Uttar Pradesh | 33 |
 | Madhya Pradesh | 22 |
 | Kerala | 20 |
@@ -71,27 +71,27 @@
 | Quality grade | Tenders |
 |---|---|
 | C | 803 |
-| D | 755 |
-| E | 376 |
+| D | 756 |
+| E | 377 |
 | A | 11 |
 
 ## By freshness
 
 | Freshness | Tenders |
 |---|---|
-| Fresh | 1932 |
+| Fresh | 1934 |
 | Recently Verified | 13 |
 
 ## Source status this run
 
 | Source | Status | Rows | Seconds |
 |---|---|---|---|
-| SECI | OK | 15 | 4.4 |
-| SECI_ARCHIVE | OK | 282 | 2.0 |
+| SECI | OK | 15 | 3.7 |
+| SECI_ARCHIVE | OK | 283 | 2.0 |
 | SECI_AWARDED | FAILED | 0 | 12.8 |
-| NTPC_RE | OK | 4 | 3.1 |
-| NTPC_RE_ARCHIVE | OK | 383 | 4.0 |
-| NHPC | EMPTY | 0 | 18.4 |
+| NTPC_RE | OK | 4 | 3.4 |
+| NTPC_RE_ARCHIVE | OK | 383 | 4.5 |
+| NHPC | EMPTY | 0 | 18.8 |
 
 ## Coverage limits
 

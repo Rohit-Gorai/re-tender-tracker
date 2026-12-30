@@ -1,15 +1,20 @@
-# Renewable tender tracker - 29 Dec 2026
+# Renewable tender tracker - 30 Dec 2026
 
-- **0** new tenders
-- **0** revised bid dates
+- **1** new tenders
+- **1** revised bid dates
 - **10** closing within 7 days
-- **335** award records across 261 tenders
+- **336** award records across 262 tenders
 - **195** financing targets
 
-**Business scope: FY26 onward. Cutoff 1 April 2025.** 894 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
+**Business scope: FY26 onward. Cutoff 1 April 2025.** 895 winner rows in scope; 808 pre-FY26 excluded (retained in tenders.csv).
 
 Primary output: **data/renewable_tender_winners.csv** (one row per tender-award relationship).
 - **571** high-severity data-quality flags
+
+## New tenders
+| Authority | Tender | Closes |
+|---|---|---|
+| SECI | Request for Proposal (RfP) Document for Selection of Land Aggregator for develop | 2027-01-15 |
 
 ## Financing targets (top 10 by capacity)
 | # | Winner | MW | Tech | COD | Confidence |
