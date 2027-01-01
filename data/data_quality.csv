@@ -879,7 +879,11 @@ LOW,WINNER_NOT_FOUND,T-4d6665b68da1,SECI,material tender closed with no winner f
 LOW,WINNER_NOT_FOUND,T-9542faf21707,SECI,material tender closed with no winner found yet,800.0
 LOW,WINNER_NOT_FOUND,T-32e6438e5564,NTPC,material tender closed with no winner found yet,1080.0
 LOW,WINNER_NOT_FOUND,T-3c562021bca0,NTPC,material tender closed with no winner found yet,296.0
+LOW,WINNER_NOT_FOUND,T-35f369c8a56e,NTPC,material tender closed with no winner found yet,1200.0
+LOW,WINNER_NOT_FOUND,T-56709e023540,NTPC,material tender closed with no winner found yet,900.0
+LOW,WINNER_NOT_FOUND,T-2a1ff5d0c585,NTPC,material tender closed with no winner found yet,600.0
 HIGH,POSSIBLE_DUPLICATE,T-bd1bd676960c,SECI,same reference number on two records,SECI/CP/IPP/15/0009/26-27
+LOW,WINNER_NOT_FOUND,T-bd1bd676960c,SECI,material tender closed with no winner found yet,700.0
 LOW,WINNER_NEEDS_VERIFICATION,T-70cc4438cd19,GUVNL,"winner from press or AI, confirm before use",NLC India
 LOW,WINNER_NEEDS_VERIFICATION,T-bd812b7761b5,GUVNL,"winner from press or AI, confirm before use",NLC India
 LOW,WINNER_NEEDS_VERIFICATION,T-948bf847c4a1,GUVNL,"winner from press or AI, confirm before use",Juniper; Jakson
@@ -1387,6 +1391,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-8fd18ed1a827,SECI,"winner from press or AI, conf
 LOW,WINNER_NEEDS_VERIFICATION,T-8b1a333ba5d9,SECI,"winner from press or AI, confirm before use",Juniper Green
 LOW,WINNER_NEEDS_VERIFICATION,T-9c832a2c2545,SECI,"winner from press or AI, confirm before use",ACME Solar
 LOW,WINNER_NEEDS_VERIFICATION,T-d04300de3a7d,SECI,"winner from press or AI, confirm before use",Renew
+LOW,WINNER_NEEDS_VERIFICATION,T-01ddf4d48f5a,SECI,"winner from press or AI, confirm before use",Juniper; Resolven; ACME Solar
 LOW,WINNER_NEEDS_VERIFICATION,T-8a50373c8d89,SJVN,"winner from press or AI, confirm before use",Renew; Resolven
 LOW,WINNER_NEEDS_VERIFICATION,T-58954615e819,SJVN,"winner from press or AI, confirm before use",Sembcorp; renew
 LOW,WINNER_NEEDS_VERIFICATION,T-09598eb67675,SJVN,"winner from press or AI, confirm before use",ACME Solar
@@ -1419,6 +1424,7 @@ LOW,WINNER_NEEDS_VERIFICATION,T-7d609baeb063,SJVN,"winner from press or AI, conf
 LOW,WINNER_NEEDS_VERIFICATION,T-8ab39b292b7c,SJVN,"winner from press or AI, confirm before use",Tata Power
 LOW,WINNER_NEEDS_VERIFICATION,T-a885034143e8,SJVN,"winner from press or AI, confirm before use",Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-67a4b9f7cf5d,SJVN,"winner from press or AI, confirm before use",renew
+LOW,WINNER_NEEDS_VERIFICATION,T-48f556b8ea70,SJVN,"winner from press or AI, confirm before use",Avaada
 LOW,WINNER_NEEDS_VERIFICATION,T-d287d11834a0,SJVN Green Energy,"winner from press or AI, confirm before use",ACME Solar; renew
 LOW,WINNER_NEEDS_VERIFICATION,T-719c789a5a75,SJVN Green Energy,"winner from press or AI, confirm before use",NLC India; Renew
 LOW,WINNER_NEEDS_VERIFICATION,T-b87ad922fb8e,SJVN Green Energy,"winner from press or AI, confirm before use",ReNew; Serentica
