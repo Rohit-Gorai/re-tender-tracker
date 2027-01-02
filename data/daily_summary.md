@@ -1,4 +1,4 @@
-# Renewable tender tracker - 01 Jan 2027
+# Renewable tender tracker - 02 Jan 2027
 
 - **0** new tenders
 - **0** revised bid dates

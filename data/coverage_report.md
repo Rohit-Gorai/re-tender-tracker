@@ -1,4 +1,4 @@
-# Coverage report - 01 Jan 2027
+# Coverage report - 02 Jan 2027
 
 ## Totals
 
@@ -86,12 +86,12 @@
 
 | Source | Status | Rows | Seconds |
 |---|---|---|---|
-| SECI | OK | 15 | 3.7 |
-| SECI_ARCHIVE | OK | 284 | 2.1 |
+| SECI | OK | 15 | 3.5 |
+| SECI_ARCHIVE | OK | 284 | 2.0 |
 | SECI_AWARDED | FAILED | 0 | 12.7 |
-| NTPC_RE | OK | 1 | 3.3 |
-| NTPC_RE_ARCHIVE | OK | 386 | 4.4 |
-| NHPC | EMPTY | 0 | 17.3 |
+| NTPC_RE | OK | 1 | 3.2 |
+| NTPC_RE_ARCHIVE | OK | 386 | 4.2 |
+| NHPC | EMPTY | 0 | 16.1 |
 
 ## Coverage limits
 
